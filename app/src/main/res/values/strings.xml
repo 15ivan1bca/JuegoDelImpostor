@@ -1,0 +1,90 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Impostor Game</string>
+    
+    <!-- Main Menu -->
+    <string name="main_title">Impostor Game</string>
+    <string name="local_game">Local Game</string>
+    <string name="online_game">Online Game</string>
+    <string name="settings">Settings</string>
+    <string name="how_to_play">How to Play</string>
+    
+    <!-- Game Setup -->
+    <string name="select_category">Select Category</string>
+    <string name="number_of_players">Number of Players</string>
+    <string name="customize_names">Customize Player Names (Optional)</string>
+    <string name="player_name_hint">Player %1$d name</string>
+    <string name="start_game">Start Game</string>
+    <string name="min_players">Minimum 3 players</string>
+    <string name="max_players">Maximum 10 players</string>
+    
+    <!-- Categories -->
+    <string name="category_football">Football Players</string>
+    <string name="category_movies">Movies</string>
+    <string name="category_actors">Actors</string>
+    <string name="category_anime_characters">Anime Characters</string>
+    <string name="category_anime">Anime Series</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_countries">Countries</string>
+    <string name="category_food">Food</string>
+    <string name="category_brands">Brands</string>
+    <string name="category_video_games">Video Games</string>
+    <string name="category_music">Musicians</string>
+    <string name="category_cars">Car Brands</string>
+    
+    <!-- Game Screen -->
+    <string name="player_turn">Player %1$d\'s turn</string>
+    <string name="your_word">Your word:</string>
+    <string name="you_are_impostor">You are the IMPOSTOR!</string>
+    <string name="say_word_hint">Say a word related to the category</string>
+    <string name="next_player">Next Player</string>
+    <string name="start_voting">Start Voting</string>
+    <string name="round_number">Round %1$d</string>
+    
+    <!-- Voting -->
+    <string name="voting_time">Voting Time!</string>
+    <string name="vote_for_impostor">Vote for who you think is the impostor:</string>
+    <string name="player_name">Player %1$d</string>
+    <string name="confirm_vote">Confirm Vote</string>
+    <string name="votes_cast">Votes cast: %1$d/%2$d</string>
+    
+    <!-- Results -->
+    <string name="game_over">Game Over!</string>
+    <string name="impostor_wins">The Impostor Wins!</string>
+    <string name="innocents_win">The Innocents Win!</string>
+    <string name="impostor_was">The impostor was Player %1$d</string>
+    <string name="the_word_was">The word was: %1$s</string>
+    <string name="play_again">Play Again</string>
+    <string name="main_menu">Main Menu</string>
+    
+    <!-- Settings -->
+    <string name="language">Language</string>
+    <string name="spanish">Spanish</string>
+    <string name="english">English</string>
+    <string name="round_duration">Round Duration (seconds)</string>
+    <string name="voting_duration">Voting Duration (seconds)</string>
+    
+    <!-- How to Play -->
+    <string name="how_to_play_title">How to Play</string>
+    <string name="rule_1">1. One player is secretly chosen as the impostor</string>
+    <string name="rule_2">2. All players except the impostor receive the same word</string>
+    <string name="rule_3">3. Players take turns saying words related to the category</string>
+    <string name="rule_4">4. The impostor must guess and try to blend in</string>
+    <string name="rule_5">5. After rounds, everyone votes for who they think is the impostor</string>
+    <string name="rule_6">6. If the impostor gets the most votes, innocents win!</string>
+    
+    <!-- Online Mode -->
+    <string name="create_room">Create Room</string>
+    <string name="join_room">Join Room</string>
+    <string name="room_code">Room Code</string>
+    <string name="waiting_for_players">Waiting for players...</string>
+    <string name="players_in_room">Players in room: %1$d</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="try_again">Try Again</string>
+</resources>

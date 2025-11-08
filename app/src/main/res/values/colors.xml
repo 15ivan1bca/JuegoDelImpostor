@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="background_primary">#FF1a1a2e</color>
+    <color name="background_secondary">#FF16213e</color>
+    <color name="button_primary">#FFe94560</color>
+    <color name="button_secondary">#FF0f3460</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_accent">#FFe94560</color>
+    
+    <!-- Game Colors -->
+    <color name="impostor_red">#FFdc143c</color>
+    <color name="innocent_blue">#FF4169e1</color>
+    <color name="category_green">#FF32cd32</color>
+    <color name="voting_orange">#FFff8c00</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FF2a2a3e</color>
+    <color name="card_border">#FF3a3a4e</color>
+    
+    <!-- Success/Error Colors -->
+    <color name="success_green">#FF28a745</color>
+    <color name="error_red">#FFdc3545</color>
+    <color name="warning_yellow">#FFffc107</color>
+</resources>

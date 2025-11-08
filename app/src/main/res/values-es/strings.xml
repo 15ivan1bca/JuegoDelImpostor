@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Juego del Impostor</string>
+    
+    <!-- Main Menu -->
+    <string name="main_title">Juego del Impostor</string>
+    <string name="local_game">Juego Local</string>
+    <string name="online_game">Juego Online</string>
+    <string name="settings">Configuración</string>
+    <string name="how_to_play">Cómo Jugar</string>
+    
+    <!-- Game Setup -->
+    <string name="select_category">Seleccionar Categoría</string>
+    <string name="number_of_players">Número de Jugadores</string>
+    <string name="customize_names">Personalizar Nombres (Opcional)</string>
+    <string name="player_name_hint">Nombre del Jugador %1$d</string>
+    <string name="start_game">Comenzar Juego</string>
+    <string name="min_players">Mínimo 3 jugadores</string>
+    <string name="max_players">Máximo 10 jugadores</string>
+    
+    <!-- Categories -->
+    <string name="category_football">Futbolistas</string>
+    <string name="category_movies">Películas</string>
+    <string name="category_actors">Actores</string>
+    <string name="category_anime_characters">Personajes de Anime</string>
+    <string name="category_anime">Series de Anime</string>
+    <string name="category_sports">Deportes</string>
+    <string name="category_countries">Países</string>
+    <string name="category_food">Comida</string>
+    <string name="category_brands">Marcas</string>
+    <string name="category_video_games">Videojuegos</string>
+    <string name="category_music">Músicos</string>
+    <string name="category_cars">Marcas de Coches</string>
+    
+    <!-- Game Screen -->
+    <string name="player_turn">Turno del Jugador %1$d</string>
+    <string name="your_word">Tu palabra:</string>
+    <string name="you_are_impostor">¡Eres el IMPOSTOR!</string>
+    <string name="say_word_hint">Di una palabra relacionada con la categoría</string>
+    <string name="next_player">Siguiente Jugador</string>
+    <string name="start_voting">Comenzar Votación</string>
+    <string name="round_number">Ronda %1$d</string>
+    
+    <!-- Voting -->
+    <string name="voting_time">¡Hora de Votar!</string>
+    <string name="vote_for_impostor">Vota por quien crees que es el impostor:</string>
+    <string name="player_name">Jugador %1$d</string>
+    <string name="confirm_vote">Confirmar Voto</string>
+    <string name="votes_cast">Votos emitidos: %1$d/%2$d</string>
+    
+    <!-- Results -->
+    <string name="game_over">¡Juego Terminado!</string>
+    <string name="impostor_wins">¡El Impostor Gana!</string>
+    <string name="innocents_win">¡Los Inocentes Ganan!</string>
+    <string name="impostor_was">El impostor era el Jugador %1$d</string>
+    <string name="the_word_was">La palabra era: %1$s</string>
+    <string name="play_again">Jugar de Nuevo</string>
+    <string name="main_menu">Menú Principal</string>
+    
+    <!-- Settings -->
+    <string name="language">Idioma</string>
+    <string name="spanish">Español</string>
+    <string name="english">Inglés</string>
+    <string name="round_duration">Duración de Ronda (segundos)</string>
+    <string name="voting_duration">Duración de Votación (segundos)</string>
+    
+    <!-- How to Play -->
+    <string name="how_to_play_title">Cómo Jugar</string>
+    <string name="rule_1">1. Un jugador es elegido en secreto como el impostor</string>
+    <string name="rule_2">2. Todos los jugadores excepto el impostor reciben la misma palabra</string>
+    <string name="rule_3">3. Los jugadores se turnan diciendo palabras relacionadas con la categoría</string>
+    <string name="rule_4">4. El impostor debe adivinar e intentar no ser descubierto</string>
+    <string name="rule_5">5. Después de las rondas, todos votan por quien creen que es el impostor</string>
+    <string name="rule_6">6. ¡Si el impostor recibe más votos, los inocentes ganan!</string>
+    
+    <!-- Online Mode -->
+    <string name="create_room">Crear Sala</string>
+    <string name="join_room">Unirse a Sala</string>
+    <string name="room_code">Código de Sala</string>
+    <string name="waiting_for_players">Esperando jugadores...</string>
+    <string name="players_in_room">Jugadores en sala: %1$d</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="back">Atrás</string>
+    <string name="loading">Cargando...</string>
+    <string name="error">Error</string>
+    <string name="try_again">Intentar de Nuevo</string>
+</resources>
